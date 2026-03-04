@@ -2,3 +2,4 @@ created 3-5 files in project in master branch.
 Adding another line in A, in master
 
 Changed something in c in f4 branch 1.git checkout
+again changed / added something
