@@ -1,3 +1,4 @@
 Chatgpt helped me.
 I added another line in B without creating a new file.
 Added new line to learn rebase
+Adding 3rd line
